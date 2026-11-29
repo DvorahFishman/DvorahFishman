@@ -1,8 +1,7 @@
- 
-# 👋 Hi, I'm Dvorah Fishman
- 
-**Computer Science student at The Open University · GPA 95 · Dean's List 2025**
- 
+![Dvorah Fishman, Computer Science Student](banner.png)
+
+**GPA 95 · Dean's List 2025**
+
 ## ✨ About me
  
 - 🎓 Third-year B.Sc. student, graduating in 2028

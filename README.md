@@ -1,4 +1,3 @@
-![Welcome](https://capsule-render.vercel.app/api?type=waving&color=gradient&height=170&section=header&text=Welcome&fontSize=44&fontColor=ffffff)
  
 # 👋 Hi, I'm Dvorah Fishman
  
@@ -10,7 +9,7 @@
 - ⚡ Fast learner who picks up new technologies and tools quickly
 - 🤖 Using AI tools (Claude, GitHub Copilot, ChatGPT) to learn, debug and build
 - 🔍 Looking for a student or entry-level tech position to gain hands-on experience
-- 📫 [Connect with me on LinkedIn](www.linkedin.com/in/devory-fishman)
+- 📫 [Connect with me on LinkedIn](https://www.linkedin.com/in/devory-fishman)
 ## 🛠️ Tech stack
  
 💻 **Languages:** `Java` `Python` `C` `C++` `SQL (basic)`
@@ -26,7 +25,7 @@
  
 | Project | About | Tech |
 | --- | --- | --- |
-| 🔐 **Secure File Transfer** | Multi-threaded client-server app with encrypted file transfer and integrity checks (course project, grade 100) | C++, Python, RSA, AES, CRC |
-| ⚙️ **Two-Pass Assembler** | Translates assembly code into machine code (course project, grade 99) | C, Linux |
-| 🌍 **[Excalidraw](https://github.com/excalidraw/excalidraw/issues/8614)** | Open-source workshop: working on a fix for search highlighting in Hebrew text | React, Git, GitHub |
+| 🔐 **[Secure File Transfer](https://github.com/DvorahFishman/secure-file-transfer)** | Multi-threaded client-server app with encrypted file transfer and integrity checks (course project, grade 100) | C++, Python, RSA, AES, CRC |
+| ⚙️ **[Two-Pass Assembler](https://github.com/DvorahFishman/two-pass-assembler)** | Translates assembly code into machine code (course project, grade 99) | C, Linux |
+| 🌍 **[Excalidraw](https://github.com/DvorahFishman/excalidraw/commits/fix-rtl-search-highlight)** | Open-source workshop: working on a fix for search highlighting in Hebrew text | React, Git, GitHub |
  

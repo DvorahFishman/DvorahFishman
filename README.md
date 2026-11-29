@@ -25,7 +25,6 @@
  
 | Project | About | Tech |
 | --- | --- | --- |
-| 🔐 **[Secure File Transfer](https://github.com/DvorahFishman/secure-file-transfer)** | Multi-threaded client-server app with encrypted file transfer and integrity checks (course project, grade 100) | C++, Python, RSA, AES, CRC |
+| 🔐 **[Secure File Transfer](https://github.com/DvorahFishman/secure-file-transfer)** | Client-server app with a multi-threaded server, encrypted file transfer and integrity checks (course project, grade 100) | C++, Python, RSA, AES, CRC |
 | ⚙️ **[Two-Pass Assembler](https://github.com/DvorahFishman/two-pass-assembler)** | Translates assembly code into machine code (course project, grade 99) | C, Linux |
-| 🌍 **[Excalidraw](https://github.com/DvorahFishman/excalidraw/commits/fix-rtl-search-highlight)** | Open-source workshop: working on a fix for search highlighting in Hebrew text | React, Git, GitHub |
- 
+| 🌍 **[Excalidraw](https://github.com/DvorahFishman/excalidraw/commit/de40caba563f4984db73ef1abcd319829d220b14)** | Open-source workshop: fix for search highlighting in Hebrew text, with a new test (in review) | React, Git, GitHub | 
